@@ -1,182 +1,240 @@
-/* =========================================
-   RESET BÁSICO
-========================================= */
-* {
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap');
+* 
+{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-  background-color: #ffffff;
-  padding: 20px;
-}
-
-/* =========================================
-   CABEÇALHO (HEADER)
-   Conceito: Flex Row com space-between
-========================================= */
-.header {
-  display: flex; /* Transforma o header em um Flex Container */
-  justify-content: space-between; /* Afasta logo, título e carrinho */
-  align-items: center; /* Centraliza verticalmente */
-  background-color: #e0e0e0;
-  padding: 15px 30px;
-  border-radius: 8px 8px 0 0;
-}
-
-.logo {
-  
+  background: url("../image/plano de fundo.jpg") no-repeat center center/cover;
   color: white;
-  padding: 15px 30px;
-  border-radius: 5px;
-  font-weight: bold;
 }
 
-.title {
-  font-size: 1.2rem;
-  color: #000;
+/* HEADER */
+
+.header {
+  background: linear-gradient(90deg, #5f00ff, #8e2de2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 150px;
+  height: auto;
 }
 
 .cart {
-  font-size: 2rem;
+  font-size: 22px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-/* =========================================
-   BARRA DE NAVEGAÇÃO
-   Conceito: Flex alinhado nas extremidades
-========================================= */
-.navbar {
+.cart:hover {
+  transform: scale(1.2);
+}
+
+.cart-count {
+  background: red;
+  border-radius: 50%;
+  padding: 3px 7px;
+  font-size: 12px;
+  position: absolute;
+  top: -10px;
+  right: -15px;
+}
+
+/* HERO */
+
+/* HERO / CARROSSEL */
+
+.hero {
+  height: 350px;
+  background: url("../image/3b1d7c4d-1248-4109-87c1-70a3972f3c2e-removebg-preview.png") no-repeat center center/cover;
   display: flex;
-  justify-content: space-between;
-  background-color: #d3d3d3;
-  padding: 10px 30px;
-  margin-top: 10px;
-}
-
-.nav-links {
-  display: flex;
-  gap: 15px; /* Espaço entre os flex-items */
-}
-
-.nav-item {
-  width: 60px;
-  height: 15px;
-  background-color: #999;
-  border-radius: 10px;
-}
-
-.nav-right-item {
-  width: 60px;
-  height: 15px;
-  background-color: #999;
-  border-radius: 10px;
-}
-
-/* =========================================
-   CARROSSEL (HERO SECTION)
-   Conceito: Flex Row com elemento crescendo (flex-grow)
-========================================= */
-.carousel-section {
-  display: flex;
-  justify-content: space-between;
   align-items: center;
-  background-color: #e0e0e0;
-  margin-top: 20px;
-  padding: 20px 30px;
-  height: 250px;
-}
-
-.carousel-banner {
-  display: flex; /* Container interno para centralizar o texto */
   justify-content: center;
-  align-items: center;
-  flex-grow: 1; /* Faz a caixa cinza ocupar todo o espaço central disponível */
-  background-color: #999;
-  height: 100%;
-  margin: 0 30px;
-}
-
-.carousel-banner h2 {
-  color: white;
-  font-weight: normal;
-}
-
-.arrow {
-  font-size: 2rem;
-  color: #999;
-  cursor: pointer;
-}
-
-/* =========================================
-   LISTA DE PRODUTOS
-   Conceito: Flex Row para criar os cards lado a lado
-========================================= */
-.products-container {
-  display: flex;
-  justify-content: space-between; /* Distribui os 5 cards uniformemente */
-  gap: 15px;
-  margin-top: 30px;
-}
-
-/* =========================================
-   CARTÃO DE PRODUTO (CARD)
-   Conceito: Flex Column para empilhar conteúdo internamente
-========================================= */
-.card {
-  display: flex;
-  flex-direction: column; /* Organiza imagem, texto e botões em coluna */
-  flex: 1; /* Faz todos os cards terem a mesma largura base */
-  background-color: #e0e0e0;
-  padding: 15px;
-  border-radius: 10px;
-  align-items: center;
-}
-
-.card-image {
-  width: 100%;
-  height: 100px;
-  background-color: #999;
-  border-radius: 8px;
-  margin-bottom: 15px;
-}
-
-.card-desc {
-  font-weight: bold;
-  margin-bottom: 15px;
-  text-align: center;
-}
-
-/* Botões genéricos */
-.btn {
-  width: 100%;
-  padding: 8px;
-  margin-bottom: 8px;
-  border: none;
-  border-radius: 5px;
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.btn-cart {
-  background-color: #b58b8b; /* Cor parecida com a do wireframe */
-}
-
-.btn-buy {
-  background-color: #8bb590; /* Cor parecida com a do wireframe */
-  margin-bottom: 0;
-}
-
-/* =========================================
-   RODAPÉ
-========================================= */
-.footer {
-  background-color: #e0e0e0;
   text-align: center;
   padding: 20px;
-  margin-top: 40px;
-  font-size: 0.9rem;
+}
+
+.hero h1 {
+  font-size: 50px;
   font-weight: bold;
+  color: white;
+  text-shadow: 0 0 15px rgba(0,0,0,0.8);
+}
+
+.hero h1 {
+  font-size: 50px;
+  font-weight: bold;
+  text-shadow: 0 0 10px #8e2de2;
+}
+
+/* PROMO BAR */
+
+.promo-bar {
+  background: #d9d9d9;
+  text-align: center;
+  padding: 15px;
+  color: black;
+  font-weight: bold;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 10px;
+}
+
+/* PRODUCTS GRID */
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 40px 80px;
+}
+
+/* CARD */
+
+.card {
+  background: #0e4d92;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* BORDA NEON */
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  padding: 2px;
+  background: linear-gradient(45deg,#00e5ff,#8e2de2,#00e5ff);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* HOVER CARD */
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+/* IMAGEM */
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* TITULO */
+
+.card h3 {
+  font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: weight ;
+  font-style: normal;
+}
+
+/* PREÇOS */
+
+.old-price {
+  text-decoration: line-through;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.new-price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #00e5ff;
+}
+
+/* BOTÃO */
+
+.card button {
+  background: linear-gradient(90deg,#00c6ff,#0072ff);
+  border: none;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg,#8e2de2,#4a00e0);
+}
+
+/* FOOTER */
+
+.footer {
+  background: linear-gradient(90deg, #5f00ff, #8e2de2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.footer-left img {
+  width: 120px;
+  height: auto;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.footer-right p {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* PAGAMENTO */
+
+.payment-icons {
+  display: flex;
+  gap: 8px;
+}
+
+.payment-icons img {
+  width: 30px;
+  transition: 0.3s;
+}
+
+.payment-icons img:hover {
+  transform: scale(1.2);
 }
