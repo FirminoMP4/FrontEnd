@@ -12,7 +12,7 @@ body {
   color: white;
 }
 
-/* HEADER */
+
 
 .header {
   background: linear-gradient(90deg, #5f00ff, #8e2de2);
@@ -48,9 +48,7 @@ body {
   right: -15px;
 }
 
-/* HERO */
 
-/* HERO / CARROSSEL */
 
 .hero {
   height: 350px;
@@ -75,7 +73,7 @@ body {
   text-shadow: 0 0 10px #8e2de2;
 }
 
-/* PROMO BAR */
+
 
 .promo-bar {
   background: #d9d9d9;
@@ -88,7 +86,7 @@ body {
   border-radius: 10px;
 }
 
-/* PRODUCTS GRID */
+
 
 .products-container {
   display: grid;
@@ -97,7 +95,7 @@ body {
   padding: 40px 80px;
 }
 
-/* CARD */
+
 
 .card {
   background: #0e4d92;
@@ -110,7 +108,7 @@ body {
   overflow: hidden;
 }
 
-/* BORDA NEON */
+
 
 .card::before {
   content: "";
@@ -139,7 +137,6 @@ body {
   box-shadow: 0 10px 25px rgba(0,0,0,0.6);
 }
 
-/* IMAGEM */
 
 .card img {
   width: 100%;
@@ -153,7 +150,7 @@ body {
   transform: scale(1.1);
 }
 
-/* TITULO */
+
 
 .card h3 {
   font-family: "Alegreya", serif;
@@ -162,7 +159,7 @@ body {
   font-style: normal;
 }
 
-/* PREÇOS */
+
 
 .old-price {
   text-decoration: line-through;
@@ -177,7 +174,7 @@ body {
   color: #00e5ff;
 }
 
-/* BOTÃO */
+
 
 .card button {
   background: linear-gradient(90deg,#00c6ff,#0072ff);
@@ -196,7 +193,7 @@ body {
   background: linear-gradient(90deg,#8e2de2,#4a00e0);
 }
 
-/* FOOTER */
+
 
 .footer {
   background: linear-gradient(90deg, #5f00ff, #8e2de2);
@@ -223,7 +220,7 @@ body {
   font-weight: bold;
 }
 
-/* PAGAMENTO */
+
 
 .payment-icons {
   display: flex;
