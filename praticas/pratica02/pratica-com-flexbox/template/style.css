@@ -27,10 +27,10 @@ body {
 }
 
 .logo {
-  background-color: #1a1a1a;
+  
   color: white;
   padding: 15px 30px;
-  border-radius: 8px;
+  border-radius: 5px;
   font-weight: bold;
 }
 
